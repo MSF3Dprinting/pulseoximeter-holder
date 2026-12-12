@@ -1,0 +1,30 @@
+Customizer file checks (T22, T25) — 2026-12-11T14:10Z, after the release export
+
+== first five lines of pulse_oximeter_holder_customizer.scad
+// @name: Pulse oximeter holder V3 (UMS V1 front part)
+// @description: Holds a Masimo handheld pulse oximeter (Rad-5, Rad-5v, Rad-G) upright in a 92 x 48 mm pocket with an open grille floor for drainage and wipe-through cleaning; slides onto any UMS V1 back part (bed rail, trolley, pole, wall)
+// @category: Universal Mounting System
+// @credit: MSF 3D Printing for All - adapted from the UMS V1 pulse oximeter holder (github.com/MSF3Dprinting/Universal-Mounting-System)
+// @license: MIT
+
+== '// @' lines in the working file: 0
+
+== T25 lint, working file
+PASS  pulse_oximeter_holder.scad (working file, 16 parameters)
+
+== T25 lint, Customizer file
+PASS  pulse_oximeter_holder_customizer.scad (Customizer file, 16 parameters)
+
+== T22 geometry: each part from the Customizer file against the release STL (compare_meshes.py)
+-- holder
+SAME  pulse_oximeter_holder_holder_v3.0.stl  same geometry, different triangulation (triangles 16932 vs 16932, volume 97674.07 vs 97674.07 mm³, size [100.  60. 124.] vs [100.  60. 124.], surface distance 5e-06 mm) — the checks carry over; run check_stl.py on this file again for watertightness and specks
+RESULT: same geometry — earlier checks carry over; 1 file(s) re-triangulated: run check_stl.py on pulse_oximeter_holder_holder_v3.0.stl again
+-- socket_coupon
+SAME  pulse_oximeter_holder_socket_coupon_v3.0.stl  identical (2228 triangles)
+RESULT: all identical — earlier checks carry over
+-- plate
+SAME  pulse_oximeter_holder_plate_v3.0.stl  identical (19160 triangles)
+RESULT: all identical — earlier checks carry over
+   holder          16932 triangles,   97674.07 mm3
+   socket_coupon    2228 triangles,   15487.40 mm3
+   plate           19160 triangles,  113161.47 mm3

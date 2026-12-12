@@ -1,0 +1,45 @@
+=== export 2026-12-11T13:04:48Z  pulse_oximeter_holder v3.0
+exporter: OpenSCAD version 2025.07.18  (/home/claude/work/pox/tools/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_holder_v3.0.stl: 68.88 g, 2h 34m 16s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    holder  pulse_oximeter_holder_holder_v3.0.stl  [part="holder"]
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_socket_coupon_v3.0.stl: 11.38 g, 41m 2s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    socket_coupon  pulse_oximeter_holder_socket_coupon_v3.0.stl  [part="coupon_socket"]
+      context views: as for holder (img/pulse_oximeter_holder_holder_context.png)
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_plate_v3.0.stl: 80.48 g, 3h 2m 15s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    plate  pulse_oximeter_holder_plate_v3.0.stl  [part="all"]
+      context views: as for holder (img/pulse_oximeter_holder_holder_context.png)
+customizer  pulse_oximeter_holder_customizer.scad  header, widgets and geometry checked
+=== done, exit 0  (exporter: /home/claude/work/pox/tools/openscad-fast)
+=== export 2026-12-11T13:32:24Z  pulse_oximeter_holder v3.0
+exporter: OpenSCAD version 2025.07.18  (/home/claude/work/pox/tools/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_holder_v3.0.stl: 68.90 g, 2h 34m 32s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    holder  pulse_oximeter_holder_holder_v3.0.stl  [part="holder"]
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_socket_coupon_v3.0.stl: 11.39 g, 41m 5s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    socket_coupon  pulse_oximeter_holder_socket_coupon_v3.0.stl  [part="coupon_socket"]
+      context views: as for holder (img/pulse_oximeter_holder_holder_context.png)
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_plate_v3.0.stl: 80.50 g, 3h 2m 11s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    plate  pulse_oximeter_holder_plate_v3.0.stl  [part="all"]
+      context views: as for holder (img/pulse_oximeter_holder_holder_context.png)
+customizer  pulse_oximeter_holder_customizer.scad  header, widgets and geometry checked
+=== done, exit 0  (exporter: /home/claude/work/pox/tools/openscad-fast)
+=== export 2026-12-11T14:05:35Z  pulse_oximeter_holder v3.0
+exporter: OpenSCAD version 2025.07.18  (/home/claude/work/pox/tools/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_holder_v3.0.stl: 68.90 g, 2h 34m 32s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    holder  pulse_oximeter_holder_holder_v3.0.stl  [part="holder"]
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_socket_coupon_v3.0.stl: 11.39 g, 41m 5s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    socket_coupon  pulse_oximeter_holder_socket_coupon_v3.0.stl  [part="coupon_socket"]
+      context views: as for holder (img/pulse_oximeter_holder_holder_context.png)
+      second overhang pass (--min-area 0.02): PASS
+      slicer: pulse_oximeter_holder_plate_v3.0.stl: 80.50 g, 3h 2m 11s  (Original Prusa MK4 Input Shaper 0.4 nozzle / 0.20mm SPEED @MK4IS 0.4 / Prusament PETG @PG; 0.2 mm layers, 2 perimeters, 15% infill)
+ok    plate  pulse_oximeter_holder_plate_v3.0.stl  [part="all"]
+      context views: as for holder (img/pulse_oximeter_holder_holder_context.png)
+customizer  pulse_oximeter_holder_customizer.scad  header, widgets and geometry checked
+=== done, exit 0  (exporter: /home/claude/work/pox/tools/openscad-fast)

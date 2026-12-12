@@ -1,0 +1,13 @@
+ECHO: "NOTE: floor gaps 13.6 mm between 4 bars of 6 mm; holder 100 x 60 x 124 mm"
+ECHO: "HARDWARE: none - slides onto any UMS V1 back part"
+ECHO: "CHECK expect_bodies=2 max_size=250"
+Geometries in cache: 42
+Geometry cache size in bytes: 1761168
+CGAL Polyhedrons in cache: 22
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.821
+   Top level object is a 3D object (manifold):
+   Genus:      4
+   Vertices:     9574
+   Facets:      19160
+[openscad_manifold] wrote /home/claude/work/pox/stl/pulse_oximeter_holder_plate_v3.0.stl in 1.8 s (Manifold)

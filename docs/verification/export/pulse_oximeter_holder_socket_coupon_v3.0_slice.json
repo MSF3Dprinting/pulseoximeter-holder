@@ -1,0 +1,21 @@
+{
+ "stl": "/home/claude/work/pox/stl/pulse_oximeter_holder_socket_coupon_v3.0.stl",
+ "printer": "Original Prusa MK4 Input Shaper 0.4 nozzle",
+ "print": "0.20mm SPEED @MK4IS 0.4",
+ "filament": "Prusament PETG @PG",
+ "settings": {
+  "binary_gcode": "0",
+  "brim_width": "0",
+  "fill_density": "15%",
+  "layer_height": "0.2",
+  "perimeters": "2",
+  "support_material": "0"
+ },
+ "sliced": true,
+ "warnings": [],
+ "grams": "11.39",
+ "mm": "3728.71",
+ "cm3": "8.97",
+ "time": "41m 5s",
+ "minutes": 41.1
+}

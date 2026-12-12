@@ -1,0 +1,5 @@
+# variants.txt — pulse oximeter holder V3 (UMS V1 front part)
+# <name> | <-D overrides> | [xN]   — used by tools/export.sh pulse_oximeter_holder.scad 3.0 variants.txt pulse_oximeter_holder_context.scad
+holder      | part="holder"
+socket_coupon | part="coupon_socket"
+plate       | part="all"

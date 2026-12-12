@@ -1,0 +1,268 @@
+[
+  {
+    "file": "/home/claude/work/pox/stl/pulse_oximeter_holder_socket_coupon_v3.0.stl",
+    "fail": [],
+    "warn": [],
+    "zero_area_faces": 0,
+    "triangles": 2228,
+    "size": [
+      60.0,
+      22.0,
+      45.0
+    ],
+    "min_z": 0.0,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume": 15487.4,
+    "bodies": 1,
+    "voids": 0,
+    "file_mb": 0.11,
+    "bed_contact_area": 987.1,
+    "footprint_area": 1261.3,
+    "bed_contact_pct": 78.3,
+    "bed_contact_min_width": 17.2,
+    "worst_overhang_deg": 45.0,
+    "worst_overhang_at": [
+      65.6,
+      54.0,
+      9.0
+    ],
+    "overhang_facets_over_limit": 0,
+    "overhang_area_over_limit": 0.0,
+    "ledges": [],
+    "bridges": [],
+    "islands": [],
+    "sections": [
+      {
+        "z": 0.3,
+        "pieces": 1,
+        "area": 1032.06,
+        "min_wall": 17.71,
+        "min_wall_at": [
+          17.84,
+          51.9
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 2.8,
+        "pieces": 1,
+        "area": 997.01,
+        "min_wall": 4.02,
+        "min_wall_at": [
+          74.42,
+          48.03
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 5.3,
+        "pieces": 1,
+        "area": 236.73,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          17.88,
+          52.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 7.8,
+        "pieces": 1,
+        "area": 246.28,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          63.06,
+          51.99
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 10.3,
+        "pieces": 1,
+        "area": 280.03,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          40.28,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 12.8,
+        "pieces": 1,
+        "area": 290.67,
+        "min_wall": 3.4,
+        "min_wall_at": [
+          46.04,
+          51.4
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 15.3,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          45.45,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 17.8,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          28.84,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 20.3,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          28.71,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 22.8,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          28.75,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 25.3,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          28.8,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 27.8,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          28.86,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 30.3,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          34.58,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 32.8,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          33.22,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 35.3,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          28.81,
+          48.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 37.8,
+        "pieces": 1,
+        "area": 291.44,
+        "min_wall": 3.99,
+        "min_wall_at": [
+          63.26,
+          51.99
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 40.3,
+        "pieces": 1,
+        "area": 335.73,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          17.83,
+          52.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 42.8,
+        "pieces": 1,
+        "area": 410.48,
+        "min_wall": 4.0,
+        "min_wall_at": [
+          17.82,
+          52.0
+        ],
+        "wall_ok": true,
+        "classified": []
+      },
+      {
+        "z": 44.7,
+        "pieces": 1,
+        "area": 373.07,
+        "min_wall": 2.97,
+        "min_wall_at": [
+          17.6,
+          51.45
+        ],
+        "wall_ok": true,
+        "classified": []
+      }
+    ],
+    "classified": [],
+    "ok": true
+  }
+]

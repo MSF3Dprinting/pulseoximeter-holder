@@ -1,0 +1,7 @@
+Faces more than 45.1 deg from vertical (overhang beyond 45 deg; 45.0-45.1 is rounding of exact 45 deg faces), off the bed
+V3 holder (stl/pulse_oximeter_holder_holder_v3.0.stl): 88 facets, 0.54 mm2 in total, largest 0.0093 mm2, steepest 67.5 deg
+   located x 45.31..46.69, y 51.60..51.98, z 91.99..92.20 (top at z 124): the ceiling of the copied UMS detent dimple
+UMS V1 reference (ref/ums_v1_pulse_oximeter_holder.stl): 185 facets, 245.47 mm2, largest 41.7386 mm2, steepest 65.3 deg
+   located x -3.58..95.58, y -1.22..52.00, z 67.42..88.20 (top at z 120)
+   of which its detent dimple (x 46 +/- 1.6, y 51.1..52.05, z 87 +/- 1.6): 61 facets, 0.69 mm2, steepest 65.3 deg;
+   the rest are the reference's own overhangs elsewhere (e.g. the 55 deg side cut-out tops that V3 replaces)

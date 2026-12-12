@@ -1,0 +1,33 @@
+sweep of pulse_oximeter_holder.scad — 30 cases — 2026-12-11 16:39 — engine openscad-fast — label: defaults
+PASS   defaults                                    1.6s  
+PASS   part=coupon_socket                          0.5s  
+PASS   part=all                                    2.0s  check_stl warn: section at Z = 0.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 2.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 5.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 7.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 10.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 12.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 15.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 17.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 20.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 22.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 25.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 27.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 30.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 32.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 35.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 37.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 40.3: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece; section at Z = 42.8: 2 separate pieces — expected if the part has several legs or walls here, a defect if the zone should be one piece
+PASS   dip_w=min(0)                                1.4s  
+PASS   dip_w=max(76)                               1.5s  
+PASS   dip_w=22                                    1.7s  
+PASS   dip_w=41                                    1.5s  
+PASS   dip_w=60                                    1.9s  
+PASS   dip_h=min(5)                                1.9s  
+PASS   dip_h=max(11)                               2.1s  
+PASS   dip_h=6.5                                   2.0s  
+PASS   dip_h=8                                     1.8s  
+PASS   dip_h=9.5                                   1.7s  
+PASS   notch_y=min(18)                             2.1s  
+PASS   notch_y=max(38)                             2.1s  
+PASS   notch_y=23.7                                1.6s  
+PASS   notch_y=28.7                                1.6s  
+PASS   notch_y=33.7                                2.1s  
+PASS   return_z=min(70)                            2.1s  
+PASS   return_z=max(96)                            2.1s  
+PASS   return_z=77                                 2.1s  
+PASS   return_z=84                                 2.2s  
+PASS   return_z=90                                 1.7s  
+PASS   window_w=min(48)                            1.6s  
+PASS   window_w=max(70)                            1.7s  
+PASS   window_w=54                                 1.7s  
+PASS   window_w=60                                 1.9s  
+PASS   window_w=65                                 1.7s  
+PASS   ghost=radg                                  1.6s  NO EFFECT (same STL as the defaults)
+PASS   ghost=none                                  1.7s  NO EFFECT (same STL as the defaults)
+SUMMARY: 30 PASS, 0 GUARD, 0 FAIL of 30
+NO EFFECT (2): the STL equals the defaults of its group: ghost=radg, ghost=none — the parameter shapes another part (sweep with --per part) or drives a feature that is off at the defaults (sweep again with it on: --fixed), or it is preview-only

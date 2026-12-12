@@ -1,0 +1,18 @@
+random_19 (-D part="holder" pocket_w=110 pocket_d=60 pocket_h=140 corner_r=3.5 wall_t=3 bar_n=4 bar_w=6 floor_t=3.5
+           lip_h=32 dip_w=0 dip_h=10 notch_y=38 return_z=89 window_w=52), flagged by the sweep's section check at
+Z = 35.3: wall 1.48 mm. The lip's crest is at Z = 3.5 + 32 = 35.5 and carries a full round of radius
+wall_t / 2 + 0.05 = 1.55 mm. Minimum width of horizontal sections approaching the crest:
+   Z      below crest   min width   full round 2*sqrt(R^2-(R-d)^2)
+   35.45     0.05         0.74         0.78
+   35.40     0.10         1.05         1.10
+   35.30     0.20         1.48         1.52
+   35.20     0.30         1.81         1.83
+   35.00     0.50         2.26         2.28
+   34.70     0.80         2.68         2.71
+   34.40     1.10         2.97         2.97
+   34.00     1.50         3.00         3.00
+   33.00     2.50         3.00         3.00
+   30.00     5.50         3.00         3.00
+The widths follow the full round of the edge, and from 1.5 mm below the crest the wall is 3.0 mm. Result: not a
+thin wall - a horizontal section through the crest of a full-round edge. Same at the default parameters wherever
+a section falls just below a crest (there the sections at 2.5 mm spacing miss the crests).

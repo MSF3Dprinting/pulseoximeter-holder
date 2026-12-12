@@ -1,0 +1,25 @@
+sweep of pulse_oximeter_holder.scad — 23 cases — 2026-12-11 16:38 — engine openscad-fast — label: defaults
+PASS   defaults                                    2.2s  
+PASS   wall_t=min(3)                               1.8s  
+PASS   wall_t=max(6)                               2.5s  
+PASS   wall_t=4.5                                  2.0s  
+PASS   wall_t=5.5                                  2.3s  
+PASS   bar_n=min(3)                                2.1s  
+PASS   bar_n=max(6)                                2.1s  
+PASS   bar_n=5                                     2.0s  
+PASS   bar_w=min(4)                                2.2s  
+PASS   bar_w=max(10)                               2.2s  
+PASS   bar_w=5.5                                   2.1s  
+PASS   bar_w=7                                     2.1s  
+PASS   bar_w=8.5                                   1.7s  
+PASS   floor_t=min(2)                              2.1s  
+PASS   floor_t=max(5)                              2.2s  
+PASS   floor_t=3                                   1.7s  
+PASS   floor_t=3.5                                 1.7s  
+PASS   floor_t=4.5                                 2.1s  
+PASS   lip_h=min(20)                               1.8s  
+PASS   lip_h=max(40)                               1.8s  
+PASS   lip_h=26                                    2.1s  
+PASS   lip_h=31                                    2.1s  
+PASS   lip_h=36                                    2.3s  
+SUMMARY: 23 PASS, 0 GUARD, 0 FAIL of 23
